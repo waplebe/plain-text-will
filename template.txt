@@ -1,0 +1,26 @@
+# Important information (private — do not commit your filled copy)
+
+Last updated: [DATE]
+
+## Accounts & access
+
+- Email (primary): 
+- Password manager: 
+- Recovery codes / 2FA: [where stored]
+
+## Digital presence
+
+- Social / profiles: [what to do — delete, memorialize, hand over]
+- Domains / hosting: [where, how to renew or transfer]
+
+## Files & keys
+
+- Important documents: [location]
+- Encryption keys / backups: [location]
+
+## Wishes
+
+[Any instructions or wishes in your own words.]
+
+---
+Store this file in a safe place. Tell one trusted person where to find it (not the contents).
